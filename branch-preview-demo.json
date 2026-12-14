@@ -1,0 +1,13 @@
+{
+  "registrationWhatsApp": "+201278310493",
+  "providers": [
+    {"id":"t1","name":"ورشة نجارة — عينة اختبار","trade":"wood","area":"حي ثاني","phone":"01000000001","featured":true,"publishContact":false,"approvedRequest":"R-AAAA-1111-0001"},
+    {"id":"t2","name":"سباك — عينة اختبار","trade":"plumb","area":"أرض الجمعيات","phone":"+201278310493","featured":false,"publishContact":true,"approvedRequest":"R-AAAA-1111-0002"},
+    {"id":"t3","name":"كهربائي — عينة اختبار","trade":"elec","area":"الشيخ زايد","phone":"01000000003","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0003"},
+    {"id":"t4","name":"فني تكييف — عينة اختبار","trade":"ac","area":"حي السلام","phone":"01000000004","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0004"},
+    {"id":"t5","name":"محارة ودهانات — عينة اختبار","trade":"paint","area":"عرايشية مصر","phone":"01000000005","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0005"},
+    {"id":"t6","name":"نقل عفش — عينة اختبار","trade":"move","area":"حي ثاني","phone":"01000000006","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0006"},
+    {"id":"t7","name":"نجار — عينة اختبار ٢","trade":"wood","area":"مدينة الإسماعيلية","phone":"01000000007","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0007"},
+    {"id":"t8","name":"خدمة تانية — عينة اختبار","trade":"other","area":"الشيخ زايد","phone":"01000000008","featured":false,"publishContact":false,"approvedRequest":"R-AAAA-1111-0008"}
+  ]
+}
